@@ -79,6 +79,8 @@ No runtime permissions are declared. On iOS the plugin adds an App Intents exten
 | **Application model** | Composer package + generated native integration |
 | **Design rule** | Independent module; no feed, vertical, or application template bundled |
 
+**Privacy manifests.** The plugin ships a `PrivacyInfo.xcprivacy` for its code in the app target and one for its extension. They declare the App Group `UserDefaults` suite (`1C8F.1`) and every other required reason API the plugin calls, so App Store Connect accepts the upload without changes to the app's own manifest.
+
 <a id="production-checklist"></a>
 ## <picture><img src=".github/assets/icons/shield.svg" width="22" height="22" alt=""></picture> Production checklist
 
