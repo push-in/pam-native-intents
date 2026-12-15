@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.2 - Unreleased
+## 0.2.2 - 2026-12-15
 
 - iOS: privacy manifests for the app target and the `PamAppIntents` extension (App Group defaults): `UserDefaults` `1C8F.1` in `ios/Resources` and `ios/IntentExtensionResources` (push-in/pam-team#740). Reading or writing an App Group
   suite is a required reason API that the app's own manifest does not cover (its `CA92.1` is for the
