@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- README: the Install steps say the plugin needs iOS 18.0 and how the app's
+  `ios.minimumVersion` gets there (`pam doctor --fix` on PAM Native 1.59.2 and
+  newer, or by hand on 1.59.1 and older) (push-in/pam-team#785).
+
 ## 0.2.2 - 2026-12-15
 
 - iOS: privacy manifests for the app target and the `PamAppIntents` extension (App Group defaults): `UserDefaults` `1C8F.1` in `ios/Resources` and `ios/IntentExtensionResources` (push-in/pam-team#740). Reading or writing an App Group
