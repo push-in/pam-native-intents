@@ -28,6 +28,21 @@ pam composer require pushinbr/pam-native-intents
 pam doctor --fix
 ```
 
+The plugin needs iOS 18.0, and a new app targets iOS 15.0, so the app's
+`ios.minimumVersion` in `pam-native.json` has to go up to `"18.0"`. On PAM
+Native 1.59.2 and newer, `pam doctor` reports it and `pam doctor --fix` raises
+it for you (`ios.minimumVersion 15.0 → 18.0 (pushinbr/pam-native-intents)`);
+on 1.59.1 and older, set it by hand:
+
+```json
+"ios": {
+  "minimumVersion": "18.0"
+}
+```
+
+Raising the minimum drops iPhones on iOS 15 to 17 from the app. Android builds
+do not depend on it (PAM Native 1.59.2 and newer).
+
 New to PAM? Create a project with `pam init my-app --template native` (see the [PAM Native overview](https://pamphp.com/native/overview/)), then come back here.
 
 <a id="quick-example"></a>
