@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- iOS: Siri and Shortcuts showed none of the registered actions when the application id has
+  `.intents` in the middle (for example `dev.intents.demo`): the App Intents extension removed every
+  `.intents` from its bundle id to find the App Group the app writes, not only its own suffix
+  (push-in/pam-team#971). The app and the extension now compute the group in one place,
+  `PamIntentAppGroup`, which drops the `.intents` suffix only in the extension. `tests/app-group.php`
+  checks both call sites and, where `swiftc` is installed, runs the Swift with such ids.
+
 ## 0.2.2 - 2026-12-15
 
 - iOS: privacy manifests for the app target and the `PamAppIntents` extension (App Group defaults): `UserDefaults` `1C8F.1` in `ios/Resources` and `ios/IntentExtensionResources` (push-in/pam-team#740). Reading or writing an App Group
