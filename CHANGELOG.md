@@ -8,6 +8,9 @@
   (push-in/pam-team#971). The app and the extension now compute the group in one place,
   `PamIntentAppGroup`, which drops the `.intents` suffix only in the extension. `tests/app-group.php`
   checks both call sites and, where `swiftc` is installed, runs the Swift with such ids.
+- README: the Install steps say the plugin needs iOS 18.0 and how the app's
+  `ios.minimumVersion` gets there (`pam doctor --fix` on PAM Native 1.60.1 and
+  newer, or by hand on 1.60.0 and older) (push-in/pam-team#785).
 
 ## 0.2.2 - 2026-12-15
 
