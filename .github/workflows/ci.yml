@@ -16,6 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        dependencies: [highest, lowest]
         php: ['8.5']
     steps:
       - uses: actions/checkout@v5
@@ -26,8 +27,8 @@ jobs:
           coverage: none
       - name: Validate package metadata
         run: composer validate --strict --no-check-lock
-      - name: Install locked-compatible dependencies
-        run: composer update --prefer-dist --no-interaction --no-progress
+      - name: Install ${{ matrix.dependencies }} dependencies
+        run: composer update --prefer-dist --no-interaction --no-progress ${{ matrix.dependencies == 'lowest' && '--prefer-lowest' || '' }}
       - name: Run package contracts
         run: |
           if [ -f tests/run.php ]; then
