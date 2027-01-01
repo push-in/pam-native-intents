@@ -6,8 +6,7 @@ declare(strict_types=1);
 // extension reads them, so both must compute the same group from their bundle
 // ids: the application id, and the application id plus ".intents" for the
 // extension. Removing every ".intents" also cut it out of an application id
-// such as dev.intents.demo, and Siri and Shortcuts never showed the actions
-// (push-in/pam-team#971).
+// such as dev.intents.demo, and Siri and Shortcuts never showed the actions.
 //
 // Returns the number of failures; prints one line per check.
 

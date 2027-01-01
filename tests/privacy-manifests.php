@@ -7,7 +7,7 @@ declare(strict_types=1);
 // reason APIs its Swift calls; App Store Connect rejects the upload otherwise
 // (ITMS-91053). The app's own manifest (PAM Native's ios-host) does not cover
 // an extension, and its UserDefaults reason (CA92.1) does not cover an App
-// Group suite (1C8F.1). push-in/pam-team#740.
+// Group suite (1C8F.1).
 //
 // Returns the number of failures; prints one line per check.
 
